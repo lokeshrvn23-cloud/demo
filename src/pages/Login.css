@@ -1,0 +1,89 @@
+.login-page {
+  width: 100%;
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+  padding: 40px 20px;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.login-card {
+  background: var(--white);
+  width: 100%;
+  max-width: 450px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.login-header {
+  background: var(--primary-color);
+  color: var(--white);
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.login-header h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: var(--secondary-color);
+}
+
+.login-header p {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+}
+
+.login-form {
+  padding: 40px 30px;
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 16px;
+  color: #94a3b8;
+}
+
+.input-with-icon input {
+  padding-left: 45px;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.forgot-password a {
+  font-size: 0.9rem;
+  color: var(--primary-color);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.forgot-password a:hover {
+  color: var(--secondary-color);
+}
+
+.login-footer {
+  text-align: center;
+  padding: 20px 30px 30px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.login-footer p {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
